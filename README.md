@@ -1,36 +1,60 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🌐 InfraMind Official Website
 
-## Getting Started
+> The official landing page for [InfraMind](https://github.com/Keninjavelas/InfraMind), an AI-Native Infrastructure Intelligence extension for Visual Studio Code.
 
-First, run the development server:
+## 🚀 Overview
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+This repository contains the source code for the official InfraMind landing page. It is designed to beautifully showcase the deterministic infrastructure cognition engine, detailing its core features across Terraform, Kubernetes, and Docker.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+InfraMind is **NOT a generic AI chatbot**. It is a local-first infrastructure semantic graph designed specifically for DevOps and Platform Engineers.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🛠️ Tech Stack
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- **Framework:** [Next.js (App Router)](https://nextjs.org/)
+- **Styling:** [Tailwind CSS](https://tailwindcss.com/)
+- **Animations:** [Framer Motion](https://www.framer.com/motion/)
+- **Icons:** [Lucide React](https://lucide.dev/)
+- **Language:** [TypeScript](https://www.typescriptlang.org/)
+- **Analytics:** Vercel Speed Insights & Analytics
 
-## Learn More
+## ⚙️ Getting Started
 
-To learn more about Next.js, take a look at the following resources:
+### Prerequisites
+- Node.js 18+
+- npm, yarn, or pnpm
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Installation
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/Keninjavelas/infra_site.git
+   cd infra_site
+   ```
 
-## Deploy on Vercel
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+3. Start the development server:
+   ```bash
+   npm run dev
+   ```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+4. Open [http://localhost:3000](http://localhost:3000) in your browser.
+
+## 🎨 Design Philosophy
+
+The website embraces a modern, sleek, "developer tool" aesthetic:
+- **Deep Dark Mode:** A focused, high-contrast dark environment suited for engineers.
+- **Micro-interactions:** Subtle glowing accents and reveal animations using `framer-motion` to make the UI feel alive and responsive.
+- **Performance:** Optimized loading with Next.js Turbopack and static optimization.
+
+## 🔗 Links
+
+- **Extension Repository:** [InfraMind on GitHub](https://github.com/Keninjavelas/InfraMind)
+- **VS Code Marketplace:** [Download InfraMind](https://marketplace.visualstudio.com/items?itemName=aryankapoor-keninjavelas.inframind)
+
+## 📝 License
+
+© 2026 Aryan Kapoor (Keninjavelas). All rights reserved.
