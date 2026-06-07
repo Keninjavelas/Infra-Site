@@ -52,6 +52,7 @@ The website embraces a modern, sleek, "developer tool" aesthetic:
 
 ## 🔗 Links
 
+- **Live Website:** [infra-site-three.vercel.app](https://infra-site-three.vercel.app/)
 - **Extension Repository:** [InfraMind on GitHub](https://github.com/Keninjavelas/InfraMind)
 - **VS Code Marketplace:** [Download InfraMind](https://marketplace.visualstudio.com/items?itemName=aryankapoor-keninjavelas.inframind)
 

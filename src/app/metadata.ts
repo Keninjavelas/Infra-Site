@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://inframind.example.com", // Placeholder until deployment
+    url: "https://infra-site-three.vercel.app/",
     title: "InfraMind - AI-Native Infrastructure Intelligence",
     description: "Understand infrastructure in seconds. Detect security risks, visualize architecture, analyze dependencies, and reason over Terraform, Kubernetes, and Docker.",
     siteName: "InfraMind",
