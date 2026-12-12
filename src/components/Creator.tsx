@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { ExternalLink } from "lucide-react";
 import { Github } from "@/components/icons/Github";
+import { OPEN_VSX_URL } from "@/lib/links";
 
 export function Creator() {
   return (
@@ -26,7 +27,7 @@ export function Creator() {
             @Keninjavelas
           </p>
 
-          <div className="flex items-center gap-4">
+          <div className="flex flex-wrap justify-center items-center gap-3">
             <Link
               href="https://github.com/Keninjavelas"
               target="_blank"
@@ -44,7 +45,12 @@ export function Creator() {
               className="flex items-center gap-1.5 text-sm font-medium text-foreground/70 hover:text-primary transition-colors"
             >
               <ExternalLink className="w-4 h-4" />
-              Publisher Profile
+              VS Code Publisher
+            </Link>
+            <div className="w-1 h-1 rounded-full bg-white/10" />
+            <Link href={OPEN_VSX_URL} target="_blank" rel="noopener noreferrer" className="flex items-center gap-1.5 text-sm font-medium text-foreground/70 hover:text-primary transition-colors">
+              <ExternalLink className="w-4 h-4" />
+              Open VSX Listing
             </Link>
           </div>
         </div>

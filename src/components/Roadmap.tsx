@@ -7,7 +7,7 @@ const completed = [
   "Terraform Support",
   "Kubernetes Support",
   "Docker Support",
-  "VS Code Marketplace Launch",
+  "VS Code Marketplace & Open VSX Launch",
   "Multi-Provider AI"
 ];
 

@@ -1,7 +1,8 @@
 import Link from "next/link";
 import Image from "next/image";
-import { Network, ExternalLink } from "lucide-react";
+import { ExternalLink } from "lucide-react";
 import { Github } from "@/components/icons/Github";
+import { GITHUB_URL, MARKETPLACE_URL, OPEN_VSX_URL } from "@/lib/links";
 
 export function Footer() {
   return (
@@ -12,8 +13,8 @@ export function Footer() {
             <Link href="/" className="flex items-center gap-3 group w-fit">
               <div className="relative w-12 h-12 group-hover:scale-105 transition-transform">
                 <Image 
-                  src="/logo.png" 
-                  alt="InfraMind Logo" 
+                  src="/brand-mark.png"
+                  alt=""
                   fill 
                   className="object-contain"
                 />
@@ -59,7 +60,7 @@ export function Footer() {
             <ul className="space-y-4">
               <li>
                 <Link 
-                  href="https://github.com/Keninjavelas/InfraMind" 
+                  href={GITHUB_URL}
                   target="_blank" 
                   rel="noopener noreferrer"
                   className="text-base text-foreground/60 hover:text-primary transition-colors flex items-center gap-2"
@@ -70,13 +71,19 @@ export function Footer() {
               </li>
               <li>
                 <Link 
-                  href="https://marketplace.visualstudio.com/items?itemName=aryankapoor-keninjavelas.inframind" 
+                  href={MARKETPLACE_URL}
                   target="_blank" 
                   rel="noopener noreferrer"
                   className="text-base text-foreground/60 hover:text-primary transition-colors flex items-center gap-2"
                 >
                   <ExternalLink className="w-4 h-4" />
                   VS Code Marketplace
+                </Link>
+              </li>
+              <li>
+                <Link href={OPEN_VSX_URL} target="_blank" rel="noopener noreferrer" className="text-base text-foreground/70 hover:text-primary transition-colors flex items-center gap-2">
+                  <ExternalLink className="w-4 h-4" />
+                  Open VSX Registry
                 </Link>
               </li>
             </ul>

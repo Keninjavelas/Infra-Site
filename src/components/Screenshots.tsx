@@ -47,10 +47,10 @@ export function Screenshots() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-4xl mx-auto mb-20">
           <h2 className="text-4xl md:text-5xl lg:text-6xl font-extrabold text-foreground mb-6">
-            Built for Visual Studio Code
+            Built for your editor
           </h2>
           <p className="text-xl md:text-2xl text-foreground/70">
-            A native experience deeply integrated into your favorite editor.
+            A native experience for VS Code and Open VSX compatible editors.
           </p>
         </div>
 

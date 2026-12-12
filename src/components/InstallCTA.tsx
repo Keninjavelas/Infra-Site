@@ -1,8 +1,9 @@
 "use client";
 
 import Link from "next/link";
-import { Download } from "lucide-react";
+import { Download, Package } from "lucide-react";
 import { Github } from "@/components/icons/Github";
+import { GITHUB_URL, MARKETPLACE_URL, OPEN_VSX_URL } from "@/lib/links";
 
 export function InstallCTA() {
   return (
@@ -15,26 +16,30 @@ export function InstallCTA() {
           Start Understanding Your Infrastructure
         </h2>
         <p className="text-2xl md:text-3xl text-foreground/80 mb-12 max-w-3xl mx-auto">
-          Install InfraMind directly from the Visual Studio Marketplace and get intelligent infrastructure insights locally.
+          Install InfraMind from the VS Code Marketplace or Open VSX Registry and get intelligent infrastructure insights locally.
         </p>
 
-        <div className="flex flex-col sm:flex-row items-center justify-center gap-6">
+        <div className="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center justify-center gap-3">
           <Link
-            href="https://marketplace.visualstudio.com/items?itemName=aryankapoor-keninjavelas.inframind"
+            href={MARKETPLACE_URL}
             target="_blank"
             rel="noopener noreferrer"
-            className="w-full sm:w-auto flex items-center justify-center gap-3 px-12 py-5 bg-primary hover:bg-primary/90 text-white rounded-2xl text-xl font-bold transition-all shadow-[0_0_20px_rgba(96,165,250,0.3)] hover:shadow-[0_0_30px_rgba(96,165,250,0.5)]"
+            className="hero-button hero-button-primary"
           >
-            <Download className="w-6 h-6" />
-            Install Extension
+            <Download className="w-5 h-5" />
+            Install from VS Code Marketplace
+          </Link>
+          <Link href={OPEN_VSX_URL} target="_blank" rel="noopener noreferrer" className="hero-button hero-button-secondary">
+            <Package className="w-5 h-5" />
+            Install from Open VSX
           </Link>
           <Link
-            href="https://github.com/Keninjavelas/InfraMind"
+            href={GITHUB_URL}
             target="_blank"
             rel="noopener noreferrer"
-            className="w-full sm:w-auto flex items-center justify-center gap-3 px-12 py-5 bg-card/50 hover:bg-card/80 border border-white/10 text-foreground rounded-2xl text-xl font-bold backdrop-blur-sm transition-colors"
+            className="hero-button hero-button-tertiary"
           >
-            <Github className="w-6 h-6" />
+            <Github className="w-5 h-5" />
             View Source
           </Link>
         </div>
